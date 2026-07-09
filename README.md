@@ -42,7 +42,7 @@ Acesse o site:
 
 Nesse site ficam disponíveis os arquivos públicos de CNPJ separados por categorias.
 
-![imageTratamento1](https://github.com/Miguel-Olimpio/TratamentoDeEmpresas/assets/107503116/imageTratamento1)
+![imageTratamento1](https://github.com/user-attachments/assets/31444e12-279d-4c8b-8995-c67bc66fc303)
 
 ### 2. Baixe os arquivos necessários
 
@@ -55,7 +55,7 @@ Para o pipeline funcionar, baixe principalmente os arquivos referentes a:
 
 As bases costumam vir compactadas em arquivos `.zip`.
 
-![imageTratamento2](https://github.com/Miguel-Olimpio/TratamentoDeEmpresas/assets/107503116/imageTratamento2)
+![imageTratamento2](https://github.com/user-attachments/assets/24942ace-7d93-46d4-9bd7-634870c030f4)
 
 ### 3. Extraia os arquivos nas pastas corretas
 
@@ -84,7 +84,7 @@ TratamentoDeEmpresas/
     F.K03200$Z.D50614.MUNICCSV
 ```
 
-![imageTratamento3](https://github.com/Miguel-Olimpio/TratamentoDeEmpresas/assets/107503116/imageTratamento3)
+![imageTratamento3](https://github.com/user-attachments/assets/b0a18166-0ff6-4c12-b0c3-4591a976b023)
 
 ### 4. Verifique se os arquivos estão no lugar certo
 
@@ -96,7 +96,7 @@ python executar_pipeline.py --diagnostico
 
 Esse comando verifica se as pastas e arquivos principais foram encontrados.
 
-![imageTratamento4](https://github.com/Miguel-Olimpio/TratamentoDeEmpresas/assets/107503116/imageTratamento4)
+![imageTratamento4](https://github.com/user-attachments/assets/7306e9b8-ffe0-43fa-b9dd-1351be652e9c)
 
 ### 5. Gere a base final
 
@@ -112,7 +112,7 @@ O arquivo final será gerado como:
 csvFinal.csv
 ```
 
-![imageTratamento5](https://github.com/Miguel-Olimpio/TratamentoDeEmpresas/assets/107503116/imageTratamento5)
+![imageTratamento5](https://github.com/user-attachments/assets/7b7d6208-14aa-4e1c-8133-fbf35e407cdd)
 
 ## FILTROS DISPONÍVEIS
 
