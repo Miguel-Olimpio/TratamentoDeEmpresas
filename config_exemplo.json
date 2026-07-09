@@ -1,0 +1,9 @@
+{
+  "ufs": ["MG"],
+  "situacoes": ["02"],
+  "municipios": [],
+  "municipios_codigos": [],
+  "cnaes": [],
+  "chunksize": 200000,
+  "arquivo_final": "csvFinal.csv"
+}

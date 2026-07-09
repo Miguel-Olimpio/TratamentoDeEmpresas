@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Bases públicas baixadas da Receita/IBGE
+empresas/
+estabelecimentos/
+socios/
+simples/
+municipios/
+motivos/
+natureza/
+paizes/
+qualificações/
+qualificacoes/
+*.zip
+*.xls
+*.xlsx
+
+# Arquivos grandes gerados pelo pipeline
+primeiraFiltragem.csv
+segundaFiltragem.csv
+terceiraFiltragem.csv
+quartaFiltragem.csv
+csvFinal.csv
+cnaes.csv
+
+# Backups e testes locais
+backups/
+teste/
